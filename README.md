@@ -1,7 +1,10 @@
 # SRE Reliability and Incident Monitor
 
-**Portfolio reference lab · standalone repository · sandbox only**
+![SRE Burn-Rate Monitor — reference architecture](docs/engineering-architecture.svg)
 
+[Engineering design notes](docs/engineering-notes.md) · [Repository files](https://github.com/yeshpal-devops/sre-observability-platform)
+
+**Portfolio reference lab · standalone repository · sandbox only**
 
 Evaluate request-based availability SLOs using synthetic one-minute request/error buckets. A 60-minute and 5-minute burn-rate pair at a 99.9% objective provides a local demonstration of multi-window alert logic. Unknown/incomplete data never silently passes.
 
@@ -22,6 +25,8 @@ The CLI evaluates exactly the newest 60 contiguous minutes; it reports request/e
 
 ## Repository layout
 
+- `docs/engineering-architecture.svg` — architecture visual.
+- `docs/engineering-notes.md` — design, boundaries and verification.
 - `sample-metrics.csv`
 - `slo.py`
 - `test_slo.py`
